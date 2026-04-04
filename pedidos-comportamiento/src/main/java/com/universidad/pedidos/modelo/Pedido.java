@@ -1,5 +1,29 @@
 package com.universidad.pedidos.modelo;
 
 public class Pedido {
-    
+
+    private final String id;
+    private final String productoId;
+    private final int cantidad;
+    private double total;
+    private String estado;
+    private boolean creditoOk;
+
+    public Pedido(String id, String productoId, int cantidad, double total, boolean creditoOk) {
+        this.id = id;
+        this.productoId = productoId;
+        this.cantidad = cantidad;
+        this.total = total;
+        this.estado = "PENDIENTE";
+        this.creditoOk = creditoOk;
+    }
+
+    public String getId() { return id; }
+    public int getCantidad() { return cantidad; }
+    public double getTotal() { return total; }
+    public String getEstado() { return estado; }
+    public boolean isCreditoOk() { return creditoOk; }
+
+    public void setEstado(String estado) { this.estado = estado; }
+    public void setTotal(double total) { this.total = total; }
 }
